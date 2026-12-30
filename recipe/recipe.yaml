@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.10"
-  version: "3.3.0.20261122"
+  version: "3.3.0.20261230"
 
 package:
   name: types-geojson
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-geojson/types_geojson-${{ version }}.tar.gz
-  sha256: 05d10d7b981c6a3afbb6753e5c4b4759e2cf838090bad7b671bd5cfa7ee831b0
+  sha256: cf675fa8d6fdf4d94bb7d260e979353f76a88524d1bd8427b71278a8466aaeb0
 
 build:
   number: 0
